@@ -1,0 +1,212 @@
+[
+  {
+    "dayCode": "U1",
+    "week": 1,
+    "exercises": [
+      {
+        "exerciseId": "U1_Weighted_Pull-Up_(pronated)",
+        "sets": 4,
+        "targetReps": 7,
+        "notes": "Add 5\u201310 kg when you hit 8 on all sets"
+      },
+      {
+        "exerciseId": "U1_Chest-Supported_Row",
+        "sets": 4,
+        "targetReps": 9,
+        "notes": "Pause 1 s at contraction"
+      },
+      {
+        "exerciseId": "U1_Meadows_Row",
+        "sets": 3,
+        "targetReps": 11,
+        "notes": "Elbows \u2193 and slightly back"
+      },
+      {
+        "exerciseId": "U1_Rope_Hammer_Curl",
+        "sets": 3,
+        "targetReps": 13,
+        "notes": "Keep elbows behind torso"
+      },
+      {
+        "exerciseId": "U1_Reverse-Wrist_Curl_(DB)",
+        "sets": 3,
+        "targetReps": 17,
+        "notes": "Forearm extensors"
+      },
+      {
+        "exerciseId": "U1_Face_Pull_+_External_Rotation",
+        "sets": 3,
+        "targetReps": 17,
+        "notes": "Rear-delt & cuff"
+      }
+    ]
+  },
+  {
+    "dayCode": "L1",
+    "week": 1,
+    "exercises": [
+      {
+        "exerciseId": "L1_Romanian_Deadlift",
+        "sets": 4,
+        "targetReps": 7,
+        "notes": "Hip-dominant, slight knee bend"
+      },
+      {
+        "exerciseId": "L1_Seated_Calf_Raise",
+        "sets": 4,
+        "targetReps": 13,
+        "notes": "2-s squeeze at top"
+      },
+      {
+        "exerciseId": "L1_45\u00b0_Hip-Extension_(band_around_neck)",
+        "sets": 3,
+        "targetReps": 11,
+        "notes": "Hamstring & glute emphasis"
+      },
+      {
+        "exerciseId": "L1_Single-Leg_Hamstring_Curl",
+        "sets": 3,
+        "targetReps": 13,
+        "notes": "Dorsiflex foot to isolate"
+      },
+      {
+        "exerciseId": "L1_Standing_Calf_Raise_(DB)",
+        "sets": 3,
+        "targetReps": 17,
+        "notes": "Full ROM, 1-s bottom stretch"
+      },
+      {
+        "exerciseId": "L1_Dead-Bug",
+        "sets": 3,
+        "targetReps": 10,
+        "notes": "Core stability"
+      }
+    ]
+  },
+  {
+    "dayCode": "U2",
+    "week": 1,
+    "exercises": [
+      {
+        "exerciseId": "U2_Neutral-Grip_Pull-Up",
+        "sets": 3,
+        "targetReps": 12,
+        "notes": "Body-weight, slow eccentric"
+      },
+      {
+        "exerciseId": "U2_Dumbbell_Bench_Press",
+        "sets": 3,
+        "targetReps": 9,
+        "notes": "30\u00b0 incline"
+      },
+      {
+        "exerciseId": "U2_Seated_DB_Shoulder_Press",
+        "sets": 3,
+        "targetReps": 9,
+        "notes": "No back support = more core"
+      },
+      {
+        "exerciseId": "U2_Supinated_Inverted_Row",
+        "sets": 3,
+        "targetReps": 11,
+        "notes": "Feet elevated"
+      },
+      {
+        "exerciseId": "U2_Rope_Triceps_Press-down",
+        "sets": 3,
+        "targetReps": 13,
+        "notes": "Elbows tucked"
+      },
+      {
+        "exerciseId": "U2_Plate_Pinch_Farmers",
+        "sets": 3,
+        "targetReps": 30,
+        "notes": "Forearm & grip"
+      }
+    ]
+  },
+  {
+    "dayCode": "L2",
+    "week": 1,
+    "exercises": [
+      {
+        "exerciseId": "L2_Glute-Ham_Raise_(machine)",
+        "sets": 4,
+        "targetReps": 7,
+        "notes": "Add weight plate if needed"
+      },
+      {
+        "exerciseId": "L2_Tibialis_Raise_(heel-walk)",
+        "sets": 4,
+        "targetReps": 17,
+        "notes": "Prevent shin splints"
+      },
+      {
+        "exerciseId": "L2_Good-Morning_(DB)",
+        "sets": 3,
+        "targetReps": 11,
+        "notes": "Hamstring & adductor stretch"
+      },
+      {
+        "exerciseId": "L2_Seated_Calf_Isometric_(45\u00b0)",
+        "sets": 3,
+        "targetReps": 30,
+        "notes": "70 % 1-RM load"
+      },
+      {
+        "exerciseId": "L2_Copenhagen_Side-Plank",
+        "sets": 3,
+        "targetReps": 30,
+        "notes": "Adductors (groin health)"
+      },
+      {
+        "exerciseId": "L2_Prone_Reverse_Hyper",
+        "sets": 3,
+        "targetReps": 15,
+        "notes": "Glute pump & de-load spine"
+      }
+    ]
+  },
+  {
+    "dayCode": "U3",
+    "week": 1,
+    "exercises": [
+      {
+        "exerciseId": "U3_Fat-Grip_Pull-Up_(chins)",
+        "sets": 4,
+        "targetReps": 7,
+        "notes": "Use Fat-Gripz or towel"
+      },
+      {
+        "exerciseId": "U3_Close-Grip_Push-Up",
+        "sets": 4,
+        "targetReps": 13,
+        "notes": "Feet elevated"
+      },
+      {
+        "exerciseId": "U3_EZ-Bar_Reverse_Curl",
+        "sets": 3,
+        "targetReps": 11,
+        "notes": "Brachialis & brachioradialis"
+      },
+      {
+        "exerciseId": "U3_Wrist_Roller",
+        "sets": 3,
+        "targetReps": 2,
+        "notes": "Minimal rest between rolls"
+      },
+      {
+        "exerciseId": "U3_DB_Hammer_Curl_(slow_eccentric)",
+        "sets": 3,
+        "targetReps": 13,
+        "notes": "4-s lowering phase"
+      },
+      {
+        "exerciseId": "U3_Band_Pull-Apart",
+        "sets": 3,
+        "targetReps": 20,
+        "notes": "Rear-delt & posture"
+      }
+    ]
+  }
+]

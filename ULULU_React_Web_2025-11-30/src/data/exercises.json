@@ -1,0 +1,459 @@
+[
+  {
+    "id": "U1_Weighted_Pull-Up_(pronated)",
+    "name": "Weighted Pull-Up (pronated)",
+    "muscleGroups": [
+      "lats",
+      "forearms"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 6,
+      "max": 8
+    },
+    "amrap": false,
+    "priority": 1,
+    "notes": "Add 5\u201310 kg when you hit 8 on all sets"
+  },
+  {
+    "id": "U1_Chest-Supported_Row",
+    "name": "Chest-Supported Row",
+    "muscleGroups": [
+      "lats"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 8,
+      "max": 10
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Pause 1 s at contraction"
+  },
+  {
+    "id": "U1_Meadows_Row",
+    "name": "Meadows Row",
+    "muscleGroups": [
+      "lats"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 10,
+      "max": 12
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Elbows \u2193 and slightly back"
+  },
+  {
+    "id": "U1_Rope_Hammer_Curl",
+    "name": "Rope Hammer Curl",
+    "muscleGroups": [
+      "forearms"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 12,
+      "max": 15
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Keep elbows behind torso"
+  },
+  {
+    "id": "U1_Reverse-Wrist_Curl_(DB)",
+    "name": "Reverse-Wrist Curl (DB)",
+    "muscleGroups": [
+      "forearms"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 15,
+      "max": 20
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Forearm extensors"
+  },
+  {
+    "id": "U1_Face_Pull_+_External_Rotation",
+    "name": "Face Pull + External Rotation",
+    "muscleGroups": [
+      "rear_delts"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 15,
+      "max": 20
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Rear-delt & cuff"
+  },
+  {
+    "id": "L1_Romanian_Deadlift",
+    "name": "Romanian Deadlift",
+    "muscleGroups": [
+      "hamstrings"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 6,
+      "max": 8
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Hip-dominant, slight knee bend"
+  },
+  {
+    "id": "L1_Seated_Calf_Raise",
+    "name": "Seated Calf Raise",
+    "muscleGroups": [
+      "calves"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 12,
+      "max": 15
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "2-s squeeze at top"
+  },
+  {
+    "id": "L1_45\u00b0_Hip-Extension_(band_around_neck)",
+    "name": "45\u00b0 Hip-Extension (band around neck)",
+    "muscleGroups": [
+      "glutes",
+      "hamstrings"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 10,
+      "max": 12
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Hamstring & glute emphasis"
+  },
+  {
+    "id": "L1_Single-Leg_Hamstring_Curl",
+    "name": "Single-Leg Hamstring Curl",
+    "muscleGroups": [
+      "hamstrings"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 12,
+      "max": 15
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Dorsiflex foot to isolate"
+  },
+  {
+    "id": "L1_Standing_Calf_Raise_(DB)",
+    "name": "Standing Calf Raise (DB)",
+    "muscleGroups": [
+      "calves"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 15,
+      "max": 20
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Full ROM, 1-s bottom stretch"
+  },
+  {
+    "id": "L1_Dead-Bug",
+    "name": "Dead-Bug",
+    "muscleGroups": [
+      "core"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 10,
+      "max": 10
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Core stability"
+  },
+  {
+    "id": "U2_Neutral-Grip_Pull-Up",
+    "name": "Neutral-Grip Pull-Up",
+    "muscleGroups": [
+      "lats",
+      "forearms"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 8,
+      "max": 12
+    },
+    "amrap": true,
+    "priority": 1,
+    "notes": "Body-weight, slow eccentric"
+  },
+  {
+    "id": "U2_Dumbbell_Bench_Press",
+    "name": "Dumbbell Bench Press",
+    "muscleGroups": [
+      "chest",
+      "triceps"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 8,
+      "max": 10
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "30\u00b0 incline"
+  },
+  {
+    "id": "U2_Seated_DB_Shoulder_Press",
+    "name": "Seated DB Shoulder Press",
+    "muscleGroups": [
+      "shoulders"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 8,
+      "max": 10
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "No back support = more core"
+  },
+  {
+    "id": "U2_Supinated_Inverted_Row",
+    "name": "Supinated Inverted Row",
+    "muscleGroups": [
+      "lats"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 10,
+      "max": 12
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Feet elevated"
+  },
+  {
+    "id": "U2_Rope_Triceps_Press-down",
+    "name": "Rope Triceps Press-down",
+    "muscleGroups": [
+      "triceps"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 12,
+      "max": 15
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Elbows tucked"
+  },
+  {
+    "id": "U2_Plate_Pinch_Farmers",
+    "name": "Plate Pinch Farmers",
+    "muscleGroups": [
+      "misc"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 30,
+      "max": 30
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Forearm & grip"
+  },
+  {
+    "id": "L2_Glute-Ham_Raise_(machine)",
+    "name": "Glute-Ham Raise (machine)",
+    "muscleGroups": [
+      "hamstrings"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 6,
+      "max": 8
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Add weight plate if needed"
+  },
+  {
+    "id": "L2_Tibialis_Raise_(heel-walk)",
+    "name": "Tibialis Raise (heel-walk)",
+    "muscleGroups": [
+      "tibialis"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 15,
+      "max": 20
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Prevent shin splints"
+  },
+  {
+    "id": "L2_Good-Morning_(DB)",
+    "name": "Good-Morning (DB)",
+    "muscleGroups": [
+      "hamstrings"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 10,
+      "max": 12
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Hamstring & adductor stretch"
+  },
+  {
+    "id": "L2_Seated_Calf_Isometric_(45\u00b0)",
+    "name": "Seated Calf Isometric (45\u00b0)",
+    "muscleGroups": [
+      "calves"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 30,
+      "max": 30
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "70 % 1-RM load"
+  },
+  {
+    "id": "L2_Copenhagen_Side-Plank",
+    "name": "Copenhagen Side-Plank",
+    "muscleGroups": [
+      "adductors"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 30,
+      "max": 30
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Adductors (groin health)"
+  },
+  {
+    "id": "L2_Prone_Reverse_Hyper",
+    "name": "Prone Reverse Hyper",
+    "muscleGroups": [
+      "glutes",
+      "hamstrings"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 15,
+      "max": 15
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Glute pump & de-load spine"
+  },
+  {
+    "id": "U3_Fat-Grip_Pull-Up_(chins)",
+    "name": "Fat-Grip Pull-Up (chins)",
+    "muscleGroups": [
+      "lats",
+      "forearms"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 6,
+      "max": 8
+    },
+    "amrap": false,
+    "priority": 1,
+    "notes": "Use Fat-Gripz or towel"
+  },
+  {
+    "id": "U3_Close-Grip_Push-Up",
+    "name": "Close-Grip Push-Up",
+    "muscleGroups": [
+      "chest",
+      "triceps"
+    ],
+    "type": "compound",
+    "repRange": {
+      "min": 12,
+      "max": 15
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Feet elevated"
+  },
+  {
+    "id": "U3_EZ-Bar_Reverse_Curl",
+    "name": "EZ-Bar Reverse Curl",
+    "muscleGroups": [
+      "forearms"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 10,
+      "max": 12
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Brachialis & brachioradialis"
+  },
+  {
+    "id": "U3_Wrist_Roller",
+    "name": "Wrist Roller",
+    "muscleGroups": [
+      "misc"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 2,
+      "max": 2
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Minimal rest between rolls"
+  },
+  {
+    "id": "U3_DB_Hammer_Curl_(slow_eccentric)",
+    "name": "DB Hammer Curl (slow eccentric)",
+    "muscleGroups": [
+      "forearms"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 12,
+      "max": 15
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "4-s lowering phase"
+  },
+  {
+    "id": "U3_Band_Pull-Apart",
+    "name": "Band Pull-Apart",
+    "muscleGroups": [
+      "rear_delts"
+    ],
+    "type": "accessory",
+    "repRange": {
+      "min": 20,
+      "max": 20
+    },
+    "amrap": false,
+    "priority": 2,
+    "notes": "Rear-delt & posture"
+  }
+]

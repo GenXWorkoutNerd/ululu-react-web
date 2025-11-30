@@ -1,0 +1,17 @@
+
+*{ box-sizing: border-box; }
+body{ font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin:0; background:#f8f9fb; }
+.header{ display:flex; align-items:center; gap:8px; padding:10px; background:#fff; border-bottom:1px solid #e5eaf0; position:sticky; top:0; }
+.daynav{ display:flex; gap:8px; }
+.daynav button{ padding:8px 10px; border:1px solid #ccc; background:#fafafa; border-radius:6px; cursor:pointer; }
+.daynav .active{ border-color:#333; font-weight:bold; }
+.container{ max-width:900px; margin:0 auto; padding:16px; }
+.card{ background:#fff; border:1px solid #e5eaf0; border-radius:10px; padding:12px; margin-bottom:12px; }
+.card h3{ margin:0 0 6px 0; }
+.row{ display:flex; align-items:center; gap:8px; margin:6px 0; }
+.input{ padding:6px; width:80px; border:1px solid #cbd5e1; border-radius:6px; }
+.slider{ width: 200px; }
+.footerBtns{ display:flex; gap:8px; }
+.small{ color:#6b7280; font-size:12px; }
+.list{ list-style:none; padding:0; margin:0; }
+.list li{ padding:6px 0; border-bottom:1px dashed #e5eaf0; }
